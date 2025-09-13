@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>weird</title>
+    </head>
+    <body>
+        <style>
+            body {
+                background-image: url(https://cdn.discordapp.com/attachments/1144265804406337599/1415885527109865573/ef0563fde1390546.png?ex=68c4d5a7&is=68c38427&hm=27b5d8b71276ec043c8ca57874ffad2d4403935eb837b22a0b7d1a8d36605232&);
+                background-size: cover;
+                background-attachment: fixed;
+            }
+        </style>
+        <div>
+            <img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415886362678399088/Group_5.png?ex=68c4d66e&is=68c384ee&hm=b9b9f4cb6699deec5a97065d485d8e687ead8c8ba23adec79d25e3f743ae5479&" height="1150" style="transform: translate(375px, 0px); position: relative;">
+            <img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415888699455176846/this_site_was_made_bc_of_i_havent_any_design_idea_for_normal_site_with_my_own_creation.png?ex=68c4d89b&is=68c3871b&hm=24ce174333e1f78b2e8bfd784f217afeddebb3d2f066515d0720e96f5184b0d2&" style="transform: translate(-635px, -625px); position: relative;">
+            <a href=""><img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415890241235058779/void.png?ex=68c4da0b&is=68c3888b&hm=db61c4f2226a98d769c309fe335a456977bd220dd123b587fc320f8ccea559cb&" style="transform: translate(-450px, -730px);"> </a>
+            <a href=""><img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415893283565076560/bio.png?ex=68c4dce0&is=68c38b60&hm=9902bb8b53de4b65efa93bab0a95aea8f4461e122b7c69de9ef9b27c2f7203d3&" style="transform: translate(1250px, -720px);"> </a>
+            <a href=""><img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415893337554157568/fate.png?ex=68c4dced&is=68c38b6d&hm=ff20ef95ea09723577f313755f9ade990d2adccb2218e7ca49456a68ccefb762&" style="transform: translate(1170px, -675px);"> </a>
+            <a href=""><img src="https://cdn.discordapp.com/attachments/1144265804406337599/1415893396261703680/curse.png?ex=68c4dcfb&is=68c38b7b&hm=7cce1c7bc6f266956e1e400dce2d5967c2e608e2db31091ee07efb880e0ac137&" style="transform: translate(1070px, -635px);"></a>
+        </div>
+        <div class="image-container">
+            <img src="https://cdn.discordapp.com/attachments/1144265804406337599/1416290369284345906/64dad15f88d5cf95.png?ex=68c64eb1&is=68c4fd31&hm=50dd507620c096910e7d527800a3196c7e943a3fcaf1a0bb8955fba3b0546894&" height="1000px" style="transform: translate(435px, -425px);">
+            <img src="https://static.wikia.nocookie.net/doctor-nowhere-creatures/images/e/e4/TheBoiledOne.png/revision/latest?cb=20240501165624" style="transform: translate(-100px, 0px);">
+        </div>
+        <audio src="https://open.spotify.com/track/6wnmRxEbwUK7WLyUtiRuT7?si=b17cf5ab179f4fa6" autoplay loop></audio>
+
+        
+    </body>
